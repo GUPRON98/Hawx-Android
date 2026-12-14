@@ -1,0 +1,14 @@
+build/
+smali_src/build/
+jar_tmp/
+android.jar
+*.keystore
+dummy.apk
+classes.dex
+extracted_jar/
+.gradle/
+*.idsig
+local.properties
+patched_game.apk
+apktool_out/
+*.log
